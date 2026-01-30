@@ -1,6 +1,6 @@
 <div class="footer">
   <div style="font-weight: bold; margin-bottom: 10px;">
-    OjayS - TI Infraestrutura
+    OjayS - Arquiteto de Cloud Computer
   </div>
   <p>
     <strong>Versão:</strong> <span id="version">1.0</span> | 
