@@ -1,6 +1,6 @@
 <div class="footer">
   <div style="font-weight: bold; margin-bottom: 10px;">
-    Vibra Energia - TI Infraestrutura
+    OjayS - TI Infraestrutura
   </div>
   <p>
     <strong>Versão:</strong> <span id="version">1.0</span> | 
@@ -8,12 +8,11 @@
     <strong>Autor:</strong> [Seu Nome]
   </p>
   <p>
-    <strong>Contato:</strong> ti-infra@vibraenergia.com.br | 
-    <a href="https://vibraenergia.atlassian.net/wiki/spaces/ITINFRA/overview" target="_blank">Wiki Interna</a> | 
-    <a href="mailto:helpdesk@vibraenergia.com.br">Helpdesk</a>
+    <strong>Contato:</strong> otavio.j@outlook.com | 
+    <a href="https://github.com/Otavioj" target="_blank">Wiki Interna</a> | 
+    <a href="mailto:otavio.j@outlook.com">Helpdesk</a>
   </p>
   <p style="font-size: 0.8em; margin-top: 10px;">
-    © 2026 Vibra Energia S.A. Todos os direitos reservados. 
-    Este documento é confidencial e destinado ao uso interno.
-  </p>
+    © 2026 Todos os direitos reservados. 
+    </p>
 </div>
