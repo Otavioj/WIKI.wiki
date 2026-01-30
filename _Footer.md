@@ -30,8 +30,3 @@
     Este documento é confidencial e destinado ao uso interno.
   </p>
 </div>
-
-<script>
-// Atualiza data automaticamente (opcional)
-document.getElementById('last-update').textContent = new Date().toLocaleDateString('pt-BR');
-</script>
