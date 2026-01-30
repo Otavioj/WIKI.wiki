@@ -1,16 +1,3 @@
-<style>
-.footer {
-  background-color: #f8f9fa;
-  border-top: 2px solid #0078d4;
-  padding: 20px;
-  margin-top: 40px;
-  text-align: center;
-  font-size: 0.9em;
-  color: #666;
-}
-.footer a { color: #0078d4; text-decoration: none; }
-</style>
-
 <div class="footer">
   <div style="font-weight: bold; margin-bottom: 10px;">
     Vibra Energia - TI Infraestrutura
