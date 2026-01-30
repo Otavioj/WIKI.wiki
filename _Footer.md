@@ -5,7 +5,7 @@
   <p>
     <strong>Versão:</strong> <span id="version">1.0</span> | 
     <strong>Última Atualização:</strong> <span id="last-update">30/01/2026</span> | 
-    <strong>Autor:</strong> [Seu Nome]
+    <strong>Autor:</strong> OjayS
   </p>
   <p>
     <strong>Contato:</strong> otavio.j@outlook.com | 
