@@ -29,7 +29,8 @@ Gerar relatório de dispositivos excluídos ("Delete ManagedDevice") usando Audi
      IntuneAuditLogs
      | where OperationName has "Delete ManagedDevice"
      | extend User = tostring(todynamic(Properties).Actor.UPN)
-     | extend DeviceId = tostring(todynamic(Properties).TargetObjectIds)
+     | extend DeviceId = tostring(todynamic(Properties).TargetObjectIds[0])
+     | join kind=leftouter IntuneDevices on DeviceId
      | project TimeGenerated, User, DeviceName, DeviceId, Result
      | sort by TimeGenerated desc
      ```
