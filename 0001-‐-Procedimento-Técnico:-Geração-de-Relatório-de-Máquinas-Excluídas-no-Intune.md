@@ -4,9 +4,10 @@
 Gerar relatório de dispositivos excluídos ("Delete ManagedDevice") usando Audit Logs e Log Analytics para auditoria e conformidade.[web:23]
 
 **Responsável:** OjayS
+
 **Versão:** 1.0
+
 **Data:** 30/01/2026
-**Aprovação:** Ojay
 
 ## Pré-requisitos
 - Acesso ao Microsoft Intune Admin Center com permissões de leitura em Audit Logs.
