@@ -1,6 +1,6 @@
 <div class="footer">
   <div style="font-weight: bold; margin-bottom: 10px;">
-    OjayS - Arquiteto de Cloud Computer
+    OjayS - Cloud Computing Architect
   </div>
   <p>
     <strong>Versão:</strong> <span id="version">1.0</span> | 
