@@ -16,16 +16,18 @@ Este procedimento descreve como restaurar o OneDrive de um utilizador quando ele
 
 ## 1. Conectar ao SharePoint Online Admin
 
-Abra o SharePoint Online Management Shell e execute:
-
 ```powershell
+#Abra o SharePoint Online Management Shell e execute:
 Connect-SPOService -Url https://dominio-admin.sharepoint.com -Credential nome@dominio.com.br
 
-
----
-
-## 2. Localizar o OneDrive eliminado
-
-```powershell
-
+#Localizar o OneDrive eliminado
 Get-SPODeletedSite -Identity https://dominio.my.sharepoint.com/personal/nome_dominio_com_br
+
+#Se não souber o URL do OneDrive eliminado, execute o seguinte comando:
+Get-SPODeletedSite -IncludeOnlyPersonalSite | FT url
+
+#Restaure o OneDrive para um estado ativo:
+Restore-SPODeletedSite -Identity https://dominio-my.sharepoint.com/personal/nome_dominio_com_br
+
+#Atribua um administrador ao OneDrive para aceder aos dados necessários:
+Set-SPOUser -Site https://dominio-my.sharepoint.com/personal/nome_dominio_com_br -LoginName nome@dominio.com.br -IsSiteCollectionAdmin $True
