@@ -13,6 +13,6 @@ Adicionar usuários ao grupo "Administradores" local em dispositivos AADJ
 - Global Admin ou Administrador de maquinas no Intune
 
 ## Passos Detalhados via Powershell
-
+```powershell
 Add-LocalGroupMember -Group "Administradores do Hyper-V" -Member "AzureAD\otavio.j@outlook.com"
-
+```
