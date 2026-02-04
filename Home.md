@@ -1,6 +1,6 @@
 # ☁️Procedimentos Cloud e Infraestrutura
 
-Repositório com procedimentos técnicos para plataformas Cloud:
+Repositório com procedimentos técnicos
 
 #### Responsável: OjayS
 
