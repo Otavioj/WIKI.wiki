@@ -73,3 +73,24 @@ OtimizarServer2019.bat
 ```
 
 ## Saída esperada:
+```cmd
+[1/8] Executando CHKDSK... (agendado para próximo reboot)
+[2/8] DISM RestoreHealth... 100% completo
+[3/8] SFC /scannow... Protegido
+[4/8] Timer Precision configurado
+[5/8] High Performance ativado
+[6/8] Memory Usage otimizado
+[7/8] DNS Cache limpo
+[8/8] OTIMIZACAO CONCLUIDA!
+```
+## 3. Pós-Otimização (Após Reboot)
+```cmd
+REM Verificar configurações aplicadas
+bcdedit /enum | findstr platform
+powercfg /list | findstr "*"
+fsutil behavior query memoryusage
+
+REM Monitorar performance
+perfmon (Performance Monitor)
+Task Manager > Performance
+```
