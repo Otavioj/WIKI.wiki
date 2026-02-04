@@ -38,3 +38,6 @@ Data: 04/02/2026
 - Ativar Administrador: ```cmd net user Administrador /active:yes ```
 - Adicionar usuário: ```cmd net user NomeUsuario Senha /add ```
 - Adicionar a grupo: ```cmd net localgroup Administradores NomeUsuario /add ```
+
+# Referência
+📖 https://learn.microsoft.com/pt-br/answers/questions/2640757/corrigir-o-perfil-de-conta-de-usu-rio
