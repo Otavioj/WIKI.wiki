@@ -1,6 +1,6 @@
 # Script para Teste de Envio de E-mail via CDO
 
-Objetivo
+#### Objetivo
 Este procedimento documenta o uso do script VBScript fornecido para testar envio de e-mails usando CDO.Message em ambientes Windows, como automações empresariais. Ele é útil para validação rápida de conectividade SMTP em infraestruturas IT.
 
 Responsável: OjayS
