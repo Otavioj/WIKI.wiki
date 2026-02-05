@@ -26,7 +26,7 @@ objEmail.Configuration.Fields.Item _
 ("http://schemas.microsoft.com/cdo/configuration/sendusing") = 2
 
 objEmail.Configuration.Fields.Item _
-("http://schemas.microsoft.com/cdo/configuration/smtpserver") = "smtpin.br.com.br"
+("http://schemas.microsoft.com/cdo/configuration/smtpserver") = "endereço do servidor SMTP"
 
 objEmail.Configuration.Fields.Item _
 ("http://schemas.microsoft.com/cdo/configuration/smtpserverport") = 25
