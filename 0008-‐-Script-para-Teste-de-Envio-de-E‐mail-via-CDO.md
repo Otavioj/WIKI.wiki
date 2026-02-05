@@ -12,7 +12,7 @@ Data: 05/02/2026
 ## Pré-requisitos
 - Execute em máquina Windows com CDOSYS instalado (padrão desde Windows 2000).
 - Permissões para acessar o servidor SMTP (porta 25 aberta no exemplo).
-- Substitua credenciais fictícias por reais: "smtpin.br.com.br", porta 25, from/to emails.
+- Substitua credenciais fictícias por reais: "endereço do servidor SMTP", porta 25, from/to emails.
 ​
 ## Tenha PowerShell ou cscript disponível para execução.
 ```powershell
