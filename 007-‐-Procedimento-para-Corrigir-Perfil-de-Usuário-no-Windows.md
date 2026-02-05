@@ -1,10 +1,12 @@
 # Procedimento para Corrigir Perfil de Usuário no Windows
 
-Objetivo
+## Objetivo
 Este procedimento corrige erros em perfis de usuário carregando um perfil temporário, comum em Windows Server ou desktop, editando o Registro. Sempre faça backup do Registro antes.
 
 Responsável: OjayS
+
 Versão: 1.0
+
 Data: 04/02/2026
 
 ## Pré-requisitos e Avisos
