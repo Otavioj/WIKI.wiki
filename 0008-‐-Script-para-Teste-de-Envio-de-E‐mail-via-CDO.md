@@ -17,7 +17,7 @@ Data: 05/02/2026
 # Script para envio de e-mail (Teste CDO)
 
 Set objEmail = CreateObject("CDO.Message")
-objEmail.From = "teste@br.com.br"
+objEmail.From = "Email para receber o teste"
 objEmail.To = "otavio.j@outlook.com"
 objEmail.Subject = "teste"
 objEmail.TextBody = "teste"
