@@ -1,18 +1,26 @@
 # Agendar reboot no schedule windows server
 
+### Crie 2 arquivos: um .bat com o comando de reboot e um .cmd para agendar sua execução toda segunda às 00:10 no Windows Server 2019. Salve em C:\Scripts\ (crie a pasta) e execute o CMD como Admin.
+
+1. Arquivo de Reboot (salve como Reboot.bat)
+
 ```cmd
-# Remove tarefa antiga se existir
-Unregister-ScheduledTask -TaskName "ReinicioSemanal" -Confirm:$false -ErrorAction SilentlyContinue
+@echo off
+REM Mensagem e reinício forçado em 60s (cancelar: shutdown /a)
+shutdown /r /f /t 60 /d p:0:0 /c "Reinicio programado toda segunda 00:10. Cancelar: shutdown /a"
 
-# Ação: Reinício forçado com delay de 60s e mensagem
-$action = New-ScheduledTaskAction -Execute "shutdown.exe" -Argument "/r /f /t 60 /d p:0:0 /c 'Reinício programado toda segunda às 00:10. Cancelar: shutdown /a'"
+```
 
-# Trigger: Toda segunda-feira às 00:10
-$trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday -At "00:10"
+2. Arquivo para Agendar (salve como AgendarReboot.cmd)
+```cmd
+@echo off
+REM Remove tarefa antiga
+schtasks /delete /tn "ReinicioSemanal" /f >nul 2>&1
 
-# Principal: Executa como SYSTEM com privilégios elevados
-$principal = New-ScheduledTaskPrincipal -UserId "SYSTEM" -LogonType ServiceAccount -RunLevel Highest
+REM Agenda execucao do Reboot.bat toda segunda 00:10 como SYSTEM
+schtasks /create /tn "ReinicioSemanal" /tr "C:\Scripts\Reboot.bat" /sc weekly /d MON /st 00:10 /ru SYSTEM /rl HIGHEST /f
 
-# Registro da tarefa
-Register-ScheduledTask -TaskName "ReinicioSemanal" -Action $action -Trigger $trigger -Principal $principal -Description "Reinicia o servidor toda segunda-feira às 00:10" -Force
+echo Tarefa criada! Executara Reboot.bat toda segunda 00:10.
+echo Verifique: taskschd.msc
+pause
 ```
