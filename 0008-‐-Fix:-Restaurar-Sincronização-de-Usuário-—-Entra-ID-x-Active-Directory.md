@@ -1,6 +1,7 @@
 # 🔧 Fix: Restaurar Sincronização de Usuário — Entra ID x Active Directory
 
 > **Categoria:** Identity & Access Management  
+> **Autor:** Otavio J.
 > **Produto:** Microsoft Entra ID (Azure AD) + Azure AD Connect  
 > **Severidade:** Média  
 > **Última atualização:** 2026-03-31
